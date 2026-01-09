@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website HTML & CSS - Icon Only</title>
+
+    <!-- FONT AWESOME CDN (ICON) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #2563eb;
+            color: white;
+            padding: 20px 50px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(to right, #2563eb, #3b82f6);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero i {
+            font-size: 70px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        /* SECTION */
+        section {
+            padding: 70px 80px;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #2563eb;
+        }
+
+        /* ABOUT */
+        .about {
+            display: flex;
+            gap: 40px;
+            text-align: center;
+        }
+
+        .about div {
+            flex: 1;
+        }
+
+        .about i {
+            font-size: 40px;
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #f3f4f6;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card i {
+            font-size: 35px;
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        /* STATS */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            background: #2563eb;
+            color: white;
+        }
+
+        .stats div {
+            padding: 40px;
+        }
+
+        .stats i {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2><i class="fa-solid fa-globe"></i> MyWebsite</h2>
+        <ul>
+            <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+            <li><a href="#services"><i class="fa-solid fa-briefcase"></i> Services</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <i class="fa-solid fa-code"></i>
+        <h1>Website Sederhana</h1>
+        <p>HTML & CSS satu halaman tanpa gambar</p>
+    </div>
+</section>
+
+<section id="about">
+    <h2>Tentang Kami</h2>
+    <div class="about">
+        <div>
+            <i class="fa-solid fa-laptop-code"></i>
+            <p>Website ini dibuat menggunakan HTML dan CSS murni tanpa framework.</p>
+        </div>
+        <div>
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>Icon menggunakan Font Awesome CDN sehingga otomatis tampil.</p>
+        </div>
+        <div>
+            <i class="fa-solid fa-rocket"></i>
+            <p>Cocok untuk tugas, latihan, dan portfolio dasar.</p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Layanan</h2>
+    <div class="services">
+        <div class="card">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Design</h3>
+            <p>Tampilan bersih dan modern.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Development</h3>
+            <p>HTML dan CSS satu file.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Responsive</h3>
+            <p>Menyesuaikan semua layar.</p>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div>
+        <i class="fa-solid fa-users"></i>
+        <h3>120+</h3>
+        <p>Pengguna</p>
+    </div>
+    <div>
+        <i class="fa-solid fa-file-code"></i>
+        <h3>50+</h3>
+        <p>Project</p>
+    </div>
+    <div>
+        <i class="fa-solid fa-award"></i>
+        <h3>10+</h3>
+        <p>Penghargaan</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Kontak</h2>
+    <form>
+        <input type="text" placeholder="Nama">
+        <input type="email" placeholder="Email">
+        <textarea rows="5" placeholder="Pesan"></textarea>
+        <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Kirim
+        </button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 MyWebsite | HTML & CSS Icon Only</p>
+</footer>
+
+</body>
+</html>
